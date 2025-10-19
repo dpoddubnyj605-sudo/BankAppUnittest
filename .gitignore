@@ -16,8 +16,10 @@ venv/
 node_modules/
 dist/
 
+# Игнорировать файлы и папки для тестов
 test_utils/.coverage
 test_utils/transactions
+.coverage
 
 transactions/transactions_1.json
 
